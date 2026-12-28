@@ -1,0 +1,33 @@
+:root {
+  /* Curated horror-anime colonial monsoon palette */
+  --bg-void: #05080d;
+  --bg-deep: #0a1118;
+  --bg-surface: rgba(12, 18, 25, 0.86);
+  --bg-card: rgba(16, 24, 33, 0.78);
+  --border-subtle: rgba(212, 178, 128, 0.16);
+  --border-strong: rgba(212, 178, 128, 0.42);
+
+  --text-primary: #ece7dc;
+  --text-secondary: #a8b0b8;
+  --text-muted: #6c7782;
+
+  --accent-brass: #d49a4e;
+  --accent-brass-soft: rgba(212, 154, 78, 0.18);
+  --accent-cold: #78a8cc;
+  --accent-danger: #c94646;
+  --accent-safe: #6ca88b;
+
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --btn-scale: 1;
+}
